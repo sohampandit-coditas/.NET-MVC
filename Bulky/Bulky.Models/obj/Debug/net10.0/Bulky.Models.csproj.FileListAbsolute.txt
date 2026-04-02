@@ -1,0 +1,11 @@
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\bin\Debug\net10.0\Bulky.Models.deps.json
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\bin\Debug\net10.0\Bulky.Models.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\bin\Debug\net10.0\Bulky.Models.pdb
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\obj\Debug\net10.0\Bulky.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\obj\Debug\net10.0\Bulky.Models.AssemblyInfoInputs.cache
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\obj\Debug\net10.0\Bulky.Models.AssemblyInfo.cs
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\obj\Debug\net10.0\Bulky.Models.csproj.CoreCompileInputs.cache
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\obj\Debug\net10.0\Bulky.Models.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\obj\Debug\net10.0\refint\Bulky.Models.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\obj\Debug\net10.0\Bulky.Models.pdb
+C:\Users\Coditas-Admin\source\repos\.NET MVC\Bulky\Bulky.Models\obj\Debug\net10.0\ref\Bulky.Models.dll
